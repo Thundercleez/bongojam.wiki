@@ -7,9 +7,9 @@ Music and Sound
 Diwa de Leon 
 
 Assets from Unity Asset Store
-[low poly toon cat](https://assetstore.unity.com/packages/3d/characters/animals/lowpoly-toon-cat-lite-66083)
-item 2
-item 3
+[Cat and Animations](https://assetstore.unity.com/packages/3d/characters/animals/lowpoly-toon-cat-lite-66083)
+[Yughues Fabric Materials](https://assetstore.unity.com/packages/2d/textures-materials/fabric/yughues-free-fabric-materials-13002)
+
 
 
 
